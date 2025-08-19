@@ -1,13 +1,13 @@
 # Ignore node_modules in both frontend and backend
-backend/node_modules
-frontend/node_modules
+Travel_guide/backend/node_modules
+Travel_guide/frontend/node_modules
 
 # Ignore environment files in backend
-backend/.env
-backend/.env.local
-backend/.env.development.local
-backend/.env.test.local
-backend/.env.production.local
+Travel_guide/backend/.env
+Travel_guide/backend/.env.local
+Travel_guide/backend/.env.development.local
+Travel_guide/backend/.env.test.local
+Travel_guide/backend/.env.production.local
 
 # Ignore system and log files
 .DS_Store
